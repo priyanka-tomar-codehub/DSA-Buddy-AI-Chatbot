@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DSA Buddy | AI Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">⌘</div>
+                <h2>DSA Buddy</h2>
+            </div>
+
+            <button class="new-chat" id="newChatBtn">
+                <span>＋</span> New Chat
+            </button>
+
+            <div class="sidebar-section">
+                <p class="section-title">YOUR ASSISTANT</p>
+
+                <div class="sidebar-item active">
+                    <span>◈</span>
+                    DSA Assistant
+                </div>
+
+                <div class="sidebar-item">
+                    <span>⌘</span>
+                    Problem Solving
+                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">P</div>
+
+                    <div>
+                        <h4>DSA Learner</h4>
+                        <p>Free Plan</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h3>DSA Assistant</h3>
+                    <span class="status">
+                        <span class="online-dot"></span>
+                        Gemini AI
+                    </span>
+                </div>
+
+                <button id="clearChatBtn" class="clear-btn">
+                    Clear Chat
+                </button>
+
+            </header>
+
+
+            <!-- Chat Area -->
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="welcome-icon">⌘</div>
+
+                    <h1>Learn DSA Smarter.</h1>
+
+                    <p>
+                        Your personal AI assistant for Data Structures
+                        and Algorithms. Ask anything about DSA.
+                    </p>
+
+
+                    <div class="suggestion-container">
+
+                        <button class="suggestion"
+                            data-question="Explain arrays with an example">
+                            <span>▤</span>
+                            <div>
+                                <h4>Arrays</h4>
+                                <p>Understand array fundamentals</p>
+                            </div>
+                        </button>
+
+                        <button class="suggestion"
+                            data-question="Explain linked lists in simple language">
+                            <span>⛓</span>
+                            <div>
+                                <h4>Linked Lists</h4>
+                                <p>Learn nodes and pointers</p>
+                            </div>
+                        </button>
+
+                        <button class="suggestion"
+                            data-question="Explain binary search with code">
+                            <span>⌕</span>
+                            <div>
+                                <h4>Binary Search</h4>
+                                <p>Learn efficient searching</p>
+                            </div>
+                        </button>
+
+                        <button class="suggestion"
+                            data-question="Explain recursion with an example">
+                            <span>↻</span>
+                            <div>
+                                <h4>Recursion</h4>
+                                <p>Understand recursive functions</p>
+                            </div>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Input Area -->
+
+            <footer class="input-section">
+
+                <div class="input-box">
+
+                    <textarea
+                        id="userInput"
+                        placeholder="Ask your DSA question..."
+                        rows="1">
+                    </textarea>
+
+                    <button id="sendBtn" class="send-btn">
+                        ↑
+                    </button>
+
+                </div>
+
+                <p class="disclaimer">
+                    DSA Buddy can make mistakes. Verify important answers.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
